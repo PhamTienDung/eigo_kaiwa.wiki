@@ -1,4 +1,1 @@
-対象:誰が英語を勉強したいです.
-目的:英語を話すことが上手になります.
-機能:
- -英語の会話を練習います.
+![](https://www.google.com.vn/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAcQjRxqFQoTCJ2hquvEqMgCFUIupgodlC4F6A&url=http%3A%2F%2Fwww.xn--nckg3oobb4951fv4ci7lpj8cpbqx7k.com%2F&psig=AFQjCNGS17y2TChAk1qFDjVKpSlfLQIYGQ&ust=1444038445920834)
