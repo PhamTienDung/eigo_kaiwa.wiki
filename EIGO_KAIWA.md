@@ -15,6 +15,3 @@
 * 保存した会話をあとから見れる。
 * チュートリアルがある。
 * オンライン辞書ができる。
-
-# ページ
-https://github.com/anhnamxtanh/eigo_kaiwa
