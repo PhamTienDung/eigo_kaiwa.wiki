@@ -18,7 +18,3 @@
 * 保存した会話をあとから見れる。
 * チュートリアルがある。
 * オンライン辞書ができる。
-
-
-# ページ
-[データベース定義](https://github.com/anhnamxtanh/eigo_kaiwa/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E5%AE%9A%E7%BE%A9)
